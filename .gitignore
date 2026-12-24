@@ -1,1 +1,3 @@
 *.zip
+# Commercial fonts: upload with the site, but keep out of this public repo
+site/assets/fonts/

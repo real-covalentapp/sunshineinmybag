@@ -29,14 +29,14 @@ Text pairs: Plum on Cream, Blush or Rose; Berry on Cream or Blush; Cream on Berr
 
 | Role | Typeface | Web stack |
 |---|---|---|
-| Display (H1, H2) | DM Serif Display | `"DM Serif Display", Georgia, serif` |
-| Subheads, nav | Palatino / Book Antiqua, tight | `"Palatino Linotype", Palatino, "Book Antiqua", serif` |
-| Quotes, editorial accents | Minion Pro | `"Minion Pro", "EB Garamond", serif` |
+| Display (H1, H2) | Minion Display | `"Minion Display", "EB Garamond", Georgia, serif` |
+| Subheads, nav, names | Minion Pro Semibold | `"Minion Pro", "EB Garamond", serif` |
+| All italics (taglines, roles, captions) | Palatino Italic | `"Palatino LT", "Palatino Linotype", Palatino, serif` |
 | Body, forms, buttons | Franklin Gothic | `"Franklin Gothic Book", "Libre Franklin", sans-serif` |
 
-- Letter spacing: Palatino `-0.02em`, DM Serif Display `-0.01em`. Body stays at 0.
-- DM Serif Display, EB Garamond and Libre Franklin are Google Fonts. The others are installed fonts: visitors without them see the fallback.
-- Minion Pro needs a web license (for example Adobe Fonts) before its files can be hosted on the site.
+- Tight everywhere: display `-0.035em`, Minion subheads `-0.04em`, body `-0.012em`, word spacing `-0.02em` in body, kerning on.
+- EB Garamond and Libre Franklin are the Google Fonts fallbacks. Minion and Palatino files live in `site/assets/fonts/`, which is not in git.
+- Minion and Palatino are commercial: confirm a web license before launch.
 
 | Level | Desktop | Mobile |
 |---|---|---|
@@ -54,19 +54,20 @@ Body line height 1.6, headline line height 1.1.
 
 ## Motifs
 - Scalloped or thick Petal photo frames, slightly tilted.
-- Four-point sparkles and soft sunburst stripes, used sparingly.
+- Four-point sparkles, used sparingly.
+- Striped, scalloped awning that fades out of the header, with no shadow.
 - Hand-drawn lines that echo the logo.
 
 ## Layout
 - Max content width 1200px, 12-column grid (1 column on mobile).
 - Spacing on an 8px scale. Sections get 96px vertical padding (56px on mobile).
 - Alternate Cream and Blush sections.
-- Corners: 16px on cards and images, pill shape for buttons.
+- Pill shape for buttons, small 6px corners on photo frames.
 
 ## Components
-- **Primary button:** Berry fill, Cream text, pill. Hover: Plum fill.
+- **Primary button:** flat Berry pill, white text, no shadow. Hover: Plum fill.
 - **Secondary button:** Berry outline and text. Hover: Blush fill.
-- **Cards:** Cream or white, soft shadow, image on top.
+- **No cards:** use type, space and photos. No boxed panels with colored edges.
 - **Header:** logo left, links center or right, "Donate" button always visible.
 - **Footer:** Plum background, Cream text, contact and social links.
 
